@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this specification, please cite it as below."
+title: "CIM4Disturbance"
+abstract: "CIM extension for disturbance modelling with PMU-based detection."
+type: dataset
+version: "0.0.0"
+license: Apache-2.0
+repository-code: "https://github.com/iOPS-RnD/CIM4Disturbance"
+authors:
+  - name: "To be confirmed"
